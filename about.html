@@ -105,21 +105,58 @@ section{padding:6rem 0}
 @media(min-width:768px){.mobile-call{display:none}}
 @media(max-width:991px){.split-img{min-height:520px}.split-text{padding:3.5rem 1.8rem}.white-card{margin:-6rem 1rem 0}.card-img{min-height:340px}}
 @media(max-width:767px){body{padding-bottom:58px}section{padding:4rem 0}.split-img .inner{padding:2rem}.stats{grid-template-columns:1fr}}
+  .topbar{background:#000;border-bottom:1px solid #1c1c1c;font-family:Arial,sans-serif;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:#9a9a9a;padding:.55rem 0}
+.topbar a{color:var(--red);font-weight:700;text-decoration:none;letter-spacing:.12em}
+.navbar{border-bottom:1px solid #1c1c1c}
+.navbar .nav-link{font-family:Arial,sans-serif;letter-spacing:.16em;font-size:.8rem;font-weight:700;position:relative}
+.navbar .nav-link.active,.navbar .nav-link:hover,.navbar .nav-link.show{color:#fff!important}
+@media(min-width:992px){.navbar .nav-link::after{content:"";position:absolute;left:1.1rem;right:1.1rem;bottom:.15rem;height:2px;background:var(--red);transform:scaleX(0);transition:transform .25s;border:0;margin:0}
+.navbar .nav-link:hover::after,.navbar .nav-link.active::after{transform:scaleX(1)}
+.navbar .dropdown-toggle::after{display:block}
+.navbar .dropdown:hover>.dropdown-menu{display:block;margin-top:0}}
+.dropdown-menu-dark{background:#0d0d0d;border:1px solid #262626;border-top:3px solid var(--red);border-radius:0;padding:.6rem 0;min-width:240px}
+.dropdown-menu-dark .dropdown-header{font-family:Arial,sans-serif;color:var(--red);letter-spacing:.22em;font-size:.68rem;text-transform:uppercase}
+.dropdown-menu-dark .dropdown-item{font-family:Arial,sans-serif;text-transform:uppercase;letter-spacing:.12em;font-size:.8rem;font-weight:600;padding:.6rem 1.3rem;color:#eee}
+.dropdown-menu-dark .dropdown-item:hover,.dropdown-menu-dark .dropdown-item:focus{background:var(--red);color:#fff}
+.nav-cta{padding:.9rem 1.5rem;font-size:.75rem}
+.nav-call-sm{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;background:var(--red);color:#fff;text-decoration:none;font-size:1.2rem}
+.navbar-toggler{border:1px solid #333;border-radius:0}
+.navbar-toggler:focus{box-shadow:none}
+@media(max-width:991px){.navbar-collapse{border-top:1px solid #1c1c1c;margin-top:.9rem;padding-top:.5rem}.navbar .nav-link{padding:.8rem 0!important;border-bottom:1px solid #1a1a1a}.dropdown-menu-dark{border:0;border-left:3px solid var(--red);margin-bottom:.5rem}}
   </style>
 </head>
 <body>
 
+  <div class="topbar d-none d-md-block">
+    <div class="container d-flex justify-content-between align-items-center">
+      <span>Independent Male Entertainer &middot; Toronto &amp; Ontario</span>
+      <span>Call or Text <a href="tel:+16473735252">647-373-5252</a></span>
+    </div>
+  </div>
   <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
     <div class="container">
       <a class="logo" href="index.html"><b>MIGUEL</b><small>Toronto Male Stripper</small></a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="d-flex align-items-center gap-2 d-lg-none">
+        <a class="nav-call-sm" href="tel:+16473735252" aria-label="Call 647-373-5252">&#9742;</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      </div>
       <div class="collapse navbar-collapse" id="mainNav">
-        <ul class="navbar-nav ms-auto align-items-lg-center">
+        <ul class="navbar-nav mx-auto align-items-lg-center">
           <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
           <li class="nav-item"><a class="nav-link active" aria-current="page" href="about.html">About</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Locations</a>
+            <ul class="dropdown-menu dropdown-menu-dark">
+              <li><span class="dropdown-header">Toronto &amp; Beyond</span></li>
+              <li><a class="dropdown-item" href="locations/blue-mountain.html">Blue Mountain</a></li><li><a class="dropdown-item" href="locations/hamilton.html">Hamilton</a></li><li><a class="dropdown-item" href="locations/london.html">London, ON</a></li><li><a class="dropdown-item" href="locations/mississauga.html">Mississauga</a></li><li><a class="dropdown-item" href="locations/muskoka.html">Muskoka</a></li><li><a class="dropdown-item" href="locations/niagara-falls.html">Niagara Falls, ON</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="contact.html#areas">All Service Areas &rarr;</a></li>
+            </ul>
+          </li>
           <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-          <li class="nav-item"><a class="nav-link nav-phone" href="tel:+16473735252">647-373-5252</a></li>
         </ul>
+        <a href="contact.html#bookForm" class="btn btn-red nav-cta d-none d-lg-inline-block">Book a Private Party &rarr;</a>
+        <a href="tel:+16473735252" class="btn btn-red nav-cta w-100 my-3 d-lg-none">Call 647-373-5252</a>
       </div>
     </div>
   </nav>
