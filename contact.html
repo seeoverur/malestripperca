@@ -93,7 +93,7 @@ section{padding:6rem 0}
 .visit h2{font-size:2.2rem;font-weight:600}
 .visit p{font-family:Arial,sans-serif;margin:0 0 .4rem;color:#ddd}
 .area-list{font-family:Arial,sans-serif;color:#ddd;columns:2;column-gap:2rem;list-style:none;padding:0}
-.area-list li{padding:.2rem 0}
+.area-list li{padding:.2rem 0 .2rem 1.15rem;position:relative;break-inside:avoid}.area-list li::before{content:"";position:absolute;left:0;top:.72em;width:6px;height:6px;background:var(--red)}
 /* footer */
 .foot-top{border-top:1px solid var(--line);padding:2.2rem 0;font-family:Arial,sans-serif;text-transform:uppercase;letter-spacing:.14em;font-size:.82rem;color:#9a9a9a}
 .foot-top .red{font-weight:700}
@@ -105,21 +105,59 @@ section{padding:6rem 0}
 @media(min-width:768px){.mobile-call{display:none}}
 @media(max-width:991px){.split-img{min-height:520px}.split-text{padding:3.5rem 1.8rem}.white-card{margin:-6rem 1rem 0}.card-img{min-height:340px}}
 @media(max-width:767px){body{padding-bottom:58px}section{padding:4rem 0}.split-img .inner{padding:2rem}.stats{grid-template-columns:1fr}}
+  .form-dark .form-control,.form-dark .form-select{border-radius:8px;color-scheme:dark;min-width:0}
+.topbar{background:#000;border-bottom:1px solid #1c1c1c;font-family:Arial,sans-serif;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:#9a9a9a;padding:.55rem 0}
+.topbar a{color:var(--red);font-weight:700;text-decoration:none;letter-spacing:.12em}
+.navbar{border-bottom:1px solid #1c1c1c}
+.navbar .nav-link{font-family:Arial,sans-serif;letter-spacing:.16em;font-size:.8rem;font-weight:700;position:relative}
+.navbar .nav-link.active,.navbar .nav-link:hover,.navbar .nav-link.show{color:#fff!important}
+@media(min-width:992px){.navbar .nav-link::after{content:"";position:absolute;left:1.1rem;right:1.1rem;bottom:.15rem;height:2px;background:var(--red);transform:scaleX(0);transition:transform .25s;border:0;margin:0}
+.navbar .nav-link:hover::after,.navbar .nav-link.active::after{transform:scaleX(1)}
+.navbar .dropdown-toggle::after{display:block}
+.navbar .dropdown:hover>.dropdown-menu{display:block;margin-top:0}}
+.dropdown-menu-dark{background:#0d0d0d;border:1px solid #262626;border-top:3px solid var(--red);border-radius:0;padding:.6rem 0;min-width:240px}
+.dropdown-menu-dark .dropdown-header{font-family:Arial,sans-serif;color:var(--red);letter-spacing:.22em;font-size:.68rem;text-transform:uppercase}
+.dropdown-menu-dark .dropdown-item{font-family:Arial,sans-serif;text-transform:uppercase;letter-spacing:.12em;font-size:.8rem;font-weight:600;padding:.6rem 1.3rem;color:#eee}
+.dropdown-menu-dark .dropdown-item:hover,.dropdown-menu-dark .dropdown-item:focus{background:var(--red);color:#fff}
+.nav-cta{padding:.9rem 1.5rem;font-size:.75rem}
+.nav-call-sm{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;background:var(--red);color:#fff;text-decoration:none;font-size:1.2rem}
+.navbar-toggler{border:1px solid #333;border-radius:0}
+.navbar-toggler:focus{box-shadow:none}
+@media(max-width:991px){.navbar-collapse{border-top:1px solid #1c1c1c;margin-top:.9rem;padding-top:.5rem}.navbar .nav-link{padding:.8rem 0!important;border-bottom:1px solid #1a1a1a}.dropdown-menu-dark{border:0;border-left:3px solid var(--red);margin-bottom:.5rem}}
   </style>
 </head>
 <body>
 
+  <div class="topbar d-none d-md-block">
+    <div class="container d-flex justify-content-between align-items-center">
+      <span>Independent Male Entertainer &middot; Toronto &amp; Ontario</span>
+      <span>Call or Text <a href="tel:+16473735252">647-373-5252</a></span>
+    </div>
+  </div>
   <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
     <div class="container">
       <a class="logo" href="index.html"><b>MIGUEL</b><small>Toronto Male Stripper</small></a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="d-flex align-items-center gap-2 d-lg-none">
+        <a class="nav-call-sm" href="tel:+16473735252" aria-label="Call 647-373-5252">&#9742;</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      </div>
       <div class="collapse navbar-collapse" id="mainNav">
-        <ul class="navbar-nav ms-auto align-items-lg-center">
+        <ul class="navbar-nav mx-auto align-items-lg-center">
           <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
           <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Locations</a>
+            <ul class="dropdown-menu dropdown-menu-dark">
+              <li><span class="dropdown-header">Toronto &amp; Beyond</span></li>
+              <li><a class="dropdown-item" href="locations/blue-mountain.html">Blue Mountain</a></li><li><a class="dropdown-item" href="locations/hamilton.html">Hamilton</a></li><li><a class="dropdown-item" href="locations/london.html">London, ON</a></li><li><a class="dropdown-item" href="locations/mississauga.html">Mississauga</a></li><li><a class="dropdown-item" href="locations/muskoka.html">Muskoka</a></li><li><a class="dropdown-item" href="locations/niagara-falls.html">Niagara Falls, ON</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="contact.html#areas">All Service Areas &rarr;</a></li>
+            </ul>
+          </li>
           <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contact</a></li>
-          <li class="nav-item"><a class="nav-link nav-phone" href="tel:+16473735252">647-373-5252</a></li>
         </ul>
+        <a href="contact.html#bookForm" class="btn btn-red nav-cta d-none d-lg-inline-block">Book a Private Party &rarr;</a>
+        <a href="tel:+16473735252" class="btn btn-red nav-cta w-100 my-3 d-lg-none">Call 647-373-5252</a>
       </div>
     </div>
   </nav>
@@ -127,8 +165,8 @@ section{padding:6rem 0}
   <header class="page-hero">
     <div class="container">
       <span class="eyebrow">Miguel &middot; Toronto, Canada</span>
-      <h1 class="mb-4">Book Your <span class="red">Show.</span></h1>
-      <p>Call or text to check your date. Weekends fill up fast.</p>
+      <h1 class="mb-4">Book Your <span class="red">Private</span> Show</h1>
+      <p>Request a quote by email, phone or text. Weekends fill up fast, so book early!</p>
     </div>
   </header>
 
@@ -137,7 +175,7 @@ section{padding:6rem 0}
       <div class="row g-0 align-items-stretch">
         <div class="col-lg-4">
           <div class="card-img d-flex align-items-center">
-            <img src="miguel4.png" alt="Miguel, Toronto male stripper" loading="lazy" onerror="this.style.display='none'">
+            <img src="049_493-1.jpg" alt="Miguel, Toronto male stripper in cowboy costume" loading="lazy" onerror="this.style.display='none'">
             <div class="white-card w-100">
               <h2>Party Types</h2>
               <div class="rule"></div>
@@ -151,25 +189,27 @@ section{padding:6rem 0}
         <div class="col-lg-5 px-4 px-lg-5 pt-5 pt-lg-0 d-flex flex-column justify-content-center">
           <span class="eyebrow">Get in Touch</span>
           <h2 class="section-title mb-3">Let's Connect.</h2>
-          <p class="text-muted-2">Planning a bachelorette, birthday or surprise show? Send the details and Miguel will reply by text with availability.</p>
-          <form class="form-dark mt-2" id="bookForm" novalidate>
-            <div class="row g-3">
-              <div class="col-sm-6"><label for="fName">Name *</label><input class="form-control" id="fName" placeholder="Your name" required></div>
-              <div class="col-sm-6"><label for="fDate">Event Date *</label><input class="form-control" id="fDate" type="date" required></div>
-              <div class="col-sm-6"><label for="fType">Party Type</label><select class="form-select" id="fType"><option>Bachelorette</option><option>Birthday</option><option>Surprise</option><option>Girls' Night</option><option>Other</option></select></div>
-              <div class="col-sm-6"><label for="fCity">City *</label><input class="form-control" id="fCity" placeholder="e.g. Mississauga" required></div>
-              <div class="col-12"><label for="fMsg">Details</label><textarea class="form-control" id="fMsg" rows="3" placeholder="Venue, number of guests, theme"></textarea></div>
-              <div class="col-12"><button type="submit" class="btn btn-red w-100">Send Message &rarr;</button></div>
-            </div>
-            <p class="small-note mt-3 mb-0">Required fields are marked with an asterisk. Sends as a text message to 647-373-5252.</p>
-          </form>
+          <p class="text-muted-2">Planning a bachelorette, birthday or surprise show? Send the details and Miguel will get back to you with availability.</p>
+          <form class="form-dark mt-2" id="bookForm" action="https://formspree.io/f/meakqrdl" method="POST"><div class="row g-3">
+<div class="col-md-6"><label for="fType">Event Type *</label><select class="form-select" id="fType" name="event_type" required><option value="">Select event type</option><option>Bachelorette</option><option>Birthday</option><option>Bridal Shower</option><option>Girls Night Out</option><option>Office Party</option><option>Corporate Event</option><option>Divorce Party</option><option>Limo Bus</option><option>Club Bookings</option><option>Retirement Party</option><option>Charity Fundraiser</option><option>Passion party</option><option>Body Painting</option><option>Going Away Party</option><option>Other</option></select></div>
+<div class="col-md-6"><label for="fDate">Event Date *</label><input class="form-control" id="fDate" name="event_date" required type="date" placeholder=""></div>
+<div class="col-md-6"><label for="fCity">Event Location (City) *</label><input class="form-control" id="fCity" name="city" required type="text" placeholder="e.g. Mississauga"></div>
+<div class="col-md-6"><label for="fTime">Requested Show Time *</label><input class="form-control" id="fTime" name="event_time" required type="time" placeholder=""></div>
+<div class="col-md-6"><label for="fGuests">Estimated Number of Guests *</label><input class="form-control" id="fGuests" name="guests" required type="number" placeholder="e.g. 15" min="1" step="1"></div>
+<div class="col-md-6"><label for="fVenue">Venue Type *</label><select class="form-select" id="fVenue" name="venue" required><option value="">Select venue type</option><option>House</option><option>Apartment</option><option>Condo</option><option>Airbnb</option><option>Cottage</option><option>Hotel</option><option>Limo Bus</option><option>Boat</option><option>Restaurant</option><option>Bar</option><option>Night Club</option><option>Office</option><option>Banquet Hall</option><option>Other</option></select></div>
+<div class="col-12"><label for="fCostume">Costume Choice</label><select class="form-select" id="fCostume" name="costume"><option value="">Select costume choice</option><option>Police Officer</option><option>Firefighter</option><option>Construction Worker</option><option>Cowboy</option><option>Military/Army</option><option>Navy</option><option>Lumberjack</option><option>Pilot</option><option>Pizza Delivery Guy</option><option>Doctor</option><option>Santa</option><option>Waiter</option><option>Hotel Manager</option><option>Leather</option><option>Biker</option><option>Business Man</option><option>Tuxedo Suit</option><option>Lifeguard</option><option>Casual</option><option>Other</option></select></div>
+<div class="col-12"><label for="fName">Your Name *</label><input class="form-control" id="fName" name="name" required type="text" placeholder="Your name"></div>
+<div class="col-md-6"><label for="fEmail">Your Email *</label><input class="form-control" id="fEmail" name="email" required type="email" placeholder="Your email"></div>
+<div class="col-md-6"><label for="fPhone">Contact Number *</label><input class="form-control" id="fPhone" name="phone" required type="tel" placeholder="Your contact number"></div>
+<div class="col-12"><label for="fMsg">Additional Details or Special Requests</label><textarea class="form-control" id="fMsg" name="message" rows="3" placeholder="Anything else we should know?"></textarea></div>
+<div hidden><input name="_gotcha" tabindex="-1" autocomplete="off"></div><div class="col-12"><button type="submit" class="btn btn-red w-100">Send Your Inquiry &rarr;</button></div><div class="col-12"><p class="text-center mb-0">Prefer to text? Send your booking inquiry to <a href="sms:+16473735252">647-373-5252</a>.</p></div></div><p class="small-note mt-3">Required fields are marked with an asterisk. Submitting a request does not confirm a booking.</p></form>
         </div>
         <div class="col-lg-3 px-4 pt-5 pt-lg-0 d-flex flex-column justify-content-center text-lg-center visit">
           <span class="eyebrow">Independent &middot; Toronto, ON</span>
           <h2 class="mb-3">Serving Ontario</h2>
           <p>Based in Toronto</p>
           <p>Travelling across the GTA &amp; beyond</p>
-          <p class="mb-4"><a href="tel:+16473735252" style="text-decoration:none">647-373-5252</a></p>
+          <p class="mb-4">Call or Text: <a href="tel:+16473735252" style="text-decoration:none">647-373-5252</a></p><p class="mb-4"><a href="mailto:booking@malestripper.ca" style="overflow-wrap:anywhere">booking@malestripper.ca</a></p>
           <div><a href="contact.html#areas" class="btn btn-outline-red">See Service Areas &rarr;</a></div>
         </div>
       </div>
@@ -181,8 +221,8 @@ section{padding:6rem 0}
       <div class="special">
         <h2 class="mb-3">Plan Something Special</h2>
         <p class="text-muted-2 mb-4">Custom themes, large groups or a surprise that has to land perfectly. Call or text Miguel directly to plan it.</p>
+        <p class="mb-2 fw-semibold fs-4">Call or Text Miguel</p>
         <a class="phone-red" href="tel:+16473735252">647-373-5252</a>
-        <p class="mt-3 mb-0"><a href="sms:+16473735252" style="border-bottom:1px solid #fff;text-decoration:none">Text Miguel to Book</a></p>
       </div>
     </div>
   </section>
@@ -194,9 +234,9 @@ section{padding:6rem 0}
           <span class="eyebrow">Service Area</span>
           <h2 class="section-title">Toronto &amp; <span class="red">Far Beyond.</span></h2>
           <div class="rule"></div>
-          <p class="text-muted-2">Based in Toronto and travelling throughout the GTA, Golden Horseshoe and Southern Ontario. Don't see your town? Text the city and date.</p>
+          <p class="text-muted-2">Based in Toronto and travelling throughout the GTA, Golden Horseshoe and Southern Ontario. Don't see your city or town listed? Simply email or text me with your location.</p>
         </div>
-        <div class="col-lg-7"><ul class="area-list"><li>Toronto</li><li>North York</li><li>Scarborough</li><li>Etobicoke</li><li>Mississauga</li><li>Brampton</li><li>Vaughan</li><li>Markham</li><li>Richmond Hill</li><li>Oakville</li><li>Burlington</li><li>Hamilton</li><li>Milton</li><li>Pickering</li><li>Ajax</li><li>Whitby</li><li>Oshawa</li><li>Newmarket</li><li>Aurora</li><li>Barrie</li><li>Guelph</li><li>Kitchener-Waterloo</li><li>Niagara Falls</li><li>St. Catharines</li></ul></div>
+        <div class="col-lg-7"><ul class="area-list"><li>Ajax</li><li>Aurora</li><li>Barrie</li><li>Belleville</li><li>Blue Mountain</li><li>Brampton</li><li>Burlington</li><li>Collingwood</li><li>Etobicoke</li><li>Grand Bend</li><li>Gravenhurst</li><li>Guelph</li><li>Hamilton</li><li>Innisfil</li><li>Kawartha Lakes</li><li>Kingston</li><li>Kitchener-Waterloo</li><li>London</li><li>Markham</li><li>Midland</li><li>Milton</li><li>Mississauga</li><li>Muskoka</li><li>Newmarket</li><li>Niagara Falls</li><li>North York</li><li>Oakville</li><li>Orillia</li><li>Oshawa</li><li>Peterborough</li><li>Pickering</li><li>Prince Edward County</li><li>Richmond Hill</li><li>Sarnia</li><li>Scarborough</li><li>St. Catharines</li><li>Toronto</li><li>Vaughan</li><li>Wasaga Beach</li><li>Whitby</li><li>Windsor</li><li>Woodstock</li></ul></div>
       </div>
     </div>
   </section>
@@ -211,8 +251,9 @@ section{padding:6rem 0}
         <div class="col-md-4 text-center text-md-start"><a class="logo" href="index.html"><b>MIGUEL</b><small>Toronto Male Stripper</small></a></div>
         <div class="col-md-5">
           <div>Independent Male Entertainer</div>
-          <div>Toronto, ON &amp; surrounding areas</div>
-          <div>Book now: <a href="tel:+16473735252">647-373-5252</a></div>
+          <div>Toronto, GTA &amp; Southern Ontario</div>
+          <div>Call or Text: <a href="tel:+16473735252">647-373-5252</a></div>
+          <div class="mt-3"><a href="contact.html" class="btn btn-red">Book Now</a></div>
         </div>
         <div class="col-md-3 text-md-end">
           <div class="mb-2">Quick Links</div>
@@ -224,21 +265,10 @@ section{padding:6rem 0}
     </div>
   </footer>
   <div class="disclaimer">
-    <div class="container">Miguel is an independent entertainer based in Toronto, Canada. All shows are private and for adult audiences 18+. Booking is by phone or text only.</div>
+    <div class="container">Miguel is an independent entertainer based in Toronto, Canada. All shows are private and for adult audiences 18+. Booking inquiries are welcome by form, email, phone or text.</div>
   </div>
   <a href="tel:+16473735252" class="mobile-call">Call 647-373-5252</a>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script>
-    (function(){
-      var f=document.getElementById('bookForm'); if(!f) return;
-      f.addEventListener('submit',function(e){
-        e.preventDefault();
-        var n=f.querySelector('#fName').value.trim(),d=f.querySelector('#fDate').value,c=f.querySelector('#fCity').value.trim();
-        if(!n||!d||!c){f.classList.add('was-validated');return;}
-        var body='Hi Miguel, booking request\nName: '+n+'\nDate: '+d+'\nParty: '+f.querySelector('#fType').value+'\nCity: '+c+'\nDetails: '+f.querySelector('#fMsg').value.trim();
-        window.location.href='sms:+16473735252?&body='+encodeURIComponent(body);
-      });
-    })();
-  </script>
+  
 </body>
 </html>
