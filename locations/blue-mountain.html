@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -14,6 +15,7 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
   <style>
 :root{--black:#070707;--panel:#111;--line:#262626;--red:#d7201f;--red-2:#ef3b3a;--text:#f2f2f2;--muted:#b9b9b9}
 *{box-sizing:border-box}
@@ -25,7 +27,6 @@ a{color:#fff}a:hover{color:var(--red-2)}
 .eyebrow.lined::before{content:"";display:inline-block;width:48px;height:1px;background:var(--red);vertical-align:middle;margin-right:18px}
 .rule{width:70px;height:3px;background:var(--red);margin:1.6rem 0}
 .text-muted-2{color:var(--muted)}
-/* nav */
 .navbar{background:#000;padding:.9rem 0}
 .logo{display:inline-block;border:4px solid #fff;padding:.15rem .7rem .25rem;line-height:.9;text-decoration:none;color:#fff!important}
 .logo b{display:block;font-size:1.9rem;font-weight:800;letter-spacing:.02em}
@@ -33,14 +34,12 @@ a{color:#fff}a:hover{color:var(--red-2)}
 .navbar .nav-link{color:#fff!important;text-transform:uppercase;font-weight:600;font-size:.95rem;padding:.5rem 1.1rem!important}
 .navbar .nav-link.active,.navbar .nav-link:hover{color:#bdbdbd!important}
 .nav-phone{color:var(--red)!important;font-weight:700;letter-spacing:.04em}
-/* buttons */
 .btn-red{background:var(--red);color:#fff;border:0;border-radius:0;font-family:Arial,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.22em;font-size:.82rem;padding:1.35rem 2.4rem}
 .btn-red:hover{background:var(--red-2);color:#fff}
 .btn-red.dark-text{color:#111}
 .link-line{display:inline-block;font-family:Arial,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.22em;font-size:.82rem;color:#fff;text-decoration:none;padding:1.35rem .2rem .4rem;border-bottom:2px solid var(--red)}
 .btn-outline-red{border:1px solid var(--red);border-radius:0;color:#fff;font-family:Arial,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.2em;font-size:.82rem;padding:1.1rem 1.8rem}
 .btn-outline-red:hover{background:var(--red);color:#fff}
-/* hero: images/hero.jpg */
 .hero{min-height:92vh;display:flex;align-items:center;background:linear-gradient(90deg,rgba(5,5,12,.92) 0%,rgba(5,5,12,.7) 50%,rgba(5,5,12,.35) 100%),url("../miguel1.png") center/cover no-repeat,radial-gradient(circle at 70% 40%,#2a1030 0%,#07070d 70%)}
 .hero h1{font-size:clamp(3rem,8vw,6.4rem)}
 .hero p.lead{max-width:640px;color:#e6e6e6;font-size:1.15rem}
@@ -49,7 +48,6 @@ a{color:#fff}a:hover{color:var(--red-2)}
 .page-hero p{max-width:720px;margin:0 auto;color:#d6d6d6}
 section{padding:6rem 0}
 .section-title{font-size:clamp(2.2rem,5vw,3.6rem)}
-/* split block */
 .split{border:1px solid var(--line);margin:0 .75rem}
 .split-img{position:relative;min-height:640px;background:#000;overflow:hidden;display:flex;align-items:flex-end}
 .split-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(100%)}
@@ -61,21 +59,17 @@ section{padding:6rem 0}
 .stats{list-style:none;padding:0;margin:1.5rem 0 0;display:grid;grid-template-columns:1fr 1fr;gap:.6rem 2rem}
 .stats li{font-family:Arial,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:.88rem;padding-left:1.4rem;position:relative}
 .stats li::before{content:"";position:absolute;left:0;top:.55em;width:9px;height:9px;background:var(--red)}
-/* photo slots */
 .photo-slot{position:relative;aspect-ratio:4/5;background:linear-gradient(135deg,#151515,#2a0e0e);overflow:hidden}
 .photo-slot::before{content:attr(data-label);position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#666;font-family:Arial,sans-serif;text-transform:uppercase;letter-spacing:.2em;font-size:.75rem}
 .photo-slot img{position:relative;width:100%;height:100%;object-fit:cover;transition:transform .5s}
 .photo-slot:hover img{transform:scale(1.04)}
-/* service rows */
 .svc{border-top:1px solid var(--line);padding:2rem 0}
 .svc h3{font-size:1.5rem;margin:0}
 .svc .num{font-family:Arial,sans-serif;color:var(--red);font-weight:700;letter-spacing:.2em;font-size:.8rem}
-/* special box */
 .special{background:var(--panel);border:1px solid var(--line);padding:3.5rem 2rem;text-align:center}
 .special h2{font-size:2rem;text-transform:none;letter-spacing:0;font-weight:600}
 .phone-red{font-family:Arial,sans-serif;font-weight:800;font-size:clamp(2rem,4vw,2.6rem);color:var(--red);text-decoration:none;letter-spacing:.03em}
 .phone-red:hover{color:var(--red-2)}
-/* contact block */
 .contact-wrap{position:relative}
 .card-img{position:relative;min-height:560px;background:linear-gradient(135deg,#1b1b1b,#2a0e0e);overflow:hidden}
 .card-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -94,7 +88,6 @@ section{padding:6rem 0}
 .visit p{font-family:Arial,sans-serif;margin:0 0 .4rem;color:#ddd}
 .area-list{font-family:Arial,sans-serif;color:#ddd;columns:2;column-gap:2rem;list-style:none;padding:0}
 .area-list li{padding:.2rem 0}
-/* footer */
 .foot-top{border-top:1px solid var(--line);padding:2.2rem 0;font-family:Arial,sans-serif;text-transform:uppercase;letter-spacing:.14em;font-size:.82rem;color:#9a9a9a}
 .foot-top .red{font-weight:700}
 .foot-main{background:#000;border-top:1px solid #333;padding:3.5rem 0;font-size:1.3rem}
@@ -182,235 +175,33 @@ section{padding:6rem 0}
     </div>
   </section>
 
-  
-<section class="pt-0">
-  <div class="container">
-    <div class="text-center mb-5">
-      <span class="eyebrow">Gallery</span>
-      <h2 class="section-title">The <span class="red">Experience</span></h2>
-    </div>
-
-    <div class="row g-3">
-      <div class="col-6 col-lg-3">
-        <div class="photo-slot">
-          <img src="../download-2.jpg" alt="Male entertainer in police officer costume" loading="lazy">
-        </div>
+  <!-- HOMEPAGE GALLERY: 16 PHOTOS -->
+  <section class="pt-0">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="eyebrow">Gallery</span>
+        <h2 class="section-title">The <span class="red">Experience</span></h2>
       </div>
-
-      <div class="col-6 col-lg-3">
-        <div class="photo-slot">
-          <img src="../Untitled-1.jpg" alt="Miguel male entertainment gallery photo" loading="lazy">
-        </div>
-      </div>
-
-      <div class="col-6 col-lg-3">
-        <div class="photo-slot">
-          <img src="../049_493-1.jpg" alt="Toronto male entertainer Miguel in cowboy costume" loading="lazy">
-        </div>
-      </div>
-
-      <div class="col-6 col-lg-3">
-        <div class="photo-slot">
-          <img src="../final-construction.png" alt="Male entertainer in construction worker costume" loading="lazy">
-        </div>
-      </div>
-
-      <div class="col-6 col-lg-3">
-        <div class="photo-slot">
-          <img src="../013_13-1.jpg" alt="Miguel, Toronto male entertainer" loading="lazy">
-        </div>
-      </div>
-
-      <div class="col-6 col-lg-3">
-        
-<form class="form-dark mt-2" id="bookForm" action="https://formspree.io/f/meakqrdl" method="POST">
-  <div class="row g-3">
-
-    <div class="col-md-6">
-      <label for="fType">Event Type *</label>
-      <select class="form-select" id="fType" name="event_type" required>
-        <option value="">Select event type</option>
-        <option>Bachelorette</option>
-        <option>Birthday</option>
-        <option>Bridal Shower</option>
-        <option>Girls Night Out</option>
-        <option>Office Party</option>
-        <option>Corporate Event</option>
-        <option>Divorce Party</option>
-        <option>Limo Bus</option>
-        <option>Club Bookings</option>
-        <option>Retirement Party</option>
-        <option>Charity Fundraiser</option>
-        <option>Passion party</option>
-        <option>Body Painting</option>
-        <option>Going Away Party</option>
-        <option>Other</option>
-      </select>
-    </div>
-
-    <div class="col-md-6">
-      <label for="fDate">Event Date *</label>
-      <input class="form-control" id="fDate" name="event_date" required type="date">
-    </div>
-
-    <div class="col-md-6">
-      <label for="fCity">Event Location (City) *</label>
-      <input class="form-control" id="fCity" name="city" required type="text" placeholder="e.g. Blue Mountain">
-    </div>
-
-    <div class="col-md-6">
-      <label for="fTime">Requested Show Time *</label>
-      <input class="form-control" id="fTime" name="event_time" required type="time">
-    </div>
-
-    <div class="col-md-6">
-      <label for="fGuests">Estimated Number of Guests *</label>
-      <input class="form-control" id="fGuests" name="guests" required type="number" min="1" placeholder="e.g. 15">
-    </div>
-
-    <div class="col-md-6">
-      <label for="fVenue">Venue Type *</label>
-      <select class="form-select" id="fVenue" name="venue" required>
-        <option value="">Select venue type</option>
-        <option>House</option>
-        <option>Apartment</option>
-        <option>Condo</option>
-        <option>Airbnb</option>
-        <option>Cottage</option>
-        <option>Hotel</option>
-        <option>Limo Bus</option>
-        <option>Boat</option>
-        <option>Restaurant</option>
-        <option>Bar</option>
-        <option>Night Club</option>
-        <option>Office</option>
-        <option>Banquet Hall</option>
-        <option>Other</option>
-      </select>
-    </div>
-
-    <div class="col-12">
-      <label for="fCostume">Costume Choice</label>
-      <select class="form-select" id="fCostume" name="costume">
-        <option value="">Select costume choice</option>
-        <option>Police Officer</option>
-        <option>Firefighter</option>
-        <option>Construction Worker</option>
-        <option>Cowboy</option>
-        <option>Military/Army</option>
-        <option>Navy</option>
-        <option>Lumberjack</option>
-        <option>Pilot</option>
-        <option>Pizza Delivery Guy</option>
-        <option>Doctor</option>
-        <option>Santa</option>
-        <option>Waiter</option>
-        <option>Hotel Manager</option>
-        <option>Leather</option>
-        <option>Biker</option>
-        <option>Business Man</option>
-        <option>Tuxedo Suit</option>
-        <option>Lifeguard</option>
-        <option>Casual</option>
-        <option>Other</option>
-      </select>
-    </div>
-
-    <div class="col-12">
-      <label for="fName">Your Name *</label>
-      <input class="form-control" id="fName" name="name" required type="text" placeholder="Your name">
-    </div>
-
-    <div class="col-md-6">
-      <label for="fEmail">Your Email *</label>
-      <input class="form-control" id="fEmail" name="email" required type="email" placeholder="Your email">
-    </div>
-
-    <div class="col-md-6">
-      <label for="fPhone">Contact Number *</label>
-      <input class="form-control" id="fPhone" name="phone" required type="tel" placeholder="Your contact number">
-    </div>
-
-    <div class="col-12">
-      <label for="fMsg">Additional Details or Special Requests</label>
-      <textarea class="form-control" id="fMsg" name="message" rows="3" placeholder="Anything else I should know?"></textarea>
-    </div>
-
-    <div hidden>
-      <input name="_gotcha" tabindex="-1" autocomplete="off">
-    </div>
-
-    <div class="col-12">
-      <button type="submit" class="btn btn-red w-100">Send Your Inquiry &rarr;</button>
-    </div>
-
-    <div class="col-12">
-      <p class="text-center mb-0">
-        Prefer to text? Send your booking inquiry to
-        <a href="sms:+16473735252">647-373-5252</a>.
-      </p>
-    </div>
-
-  </div>
-  <p class="small-note mt-3">Required fields are marked with an asterisk. Submitting a request does not confirm a booking.</p>
-</form>
-      <div class="col-6 col-lg-3">
-        <div class="photo-slot">
-          <img src="../E7-175-1.jpg" alt="Shirtless male performer wearing grey camouflage trousers outdoors" loading="lazy">
-        </div>
-      </div>
-
-      <div class="col-6 col-lg-3">
-        <div class="photo-slot">
-          <img src="../miguel1.png" alt="Miguel performing at a Toronto bachelorette party" style="object-position:center top" loading="lazy">
-        </div>
-      </div>
-
-      <div class="col-6 col-lg-3">
-        <div class="photo-slot">
-          <img src="../miguel2.png" alt="Toronto male stripper in themed costume" loading="lazy">
-        </div>
-      </div>
-
-      <div class="col-6 col-lg-3">
-        <div class="photo-slot">
-          <img src="../image-25.png" alt="Cowboy-themed male dancer performing at a bachelorette celebration" loading="lazy">
-        </div>
-      </div>
-
-      <div class="col-6 col-lg-3">
-        <div class="photo-slot">
-          <img src="../miguel4.png" alt="Birthday party male entertainer in Toronto" loading="lazy">
-        </div>
-      </div>
-
-      <div class="col-6 col-lg-3">
-        <div class="photo-slot">
-          <img src="../102_0242.jpg" alt="Male entertainer in a white naval officer costume beside an ornate mirror" loading="lazy">
-        </div>
-      </div>
-
-      <div class="col-6 col-lg-3">
-        <div class="photo-slot">
-          <img src="../110_110-1.jpg" alt="Toronto male dancer posing poolside in a white captain uniform" loading="lazy">
-        </div>
-      </div>
-
-      <div class="col-6 col-lg-3">
-        <div class="photo-slot">
-          <img src="../miguel3.png" alt="Private male stripper show in a Toronto hotel suite" loading="lazy">
-        </div>
-      </div>
-
-      <div class="col-6 col-lg-3">
-        <div class="photo-slot">
-          <img src="../E7-302-1.jpg" alt="Toronto male dancer portfolio photo" loading="lazy">
-        </div>
+      <div class="row g-3">
+        <div class="col-6 col-lg-3"><div class="photo-slot"><img src="../download-2.jpg" alt="Male entertainer in police officer costume" loading="lazy"></div></div>
+        <div class="col-6 col-lg-3"><div class="photo-slot"><img src="../Untitled-1.jpg" alt="Miguel male entertainment gallery photo" loading="lazy"></div></div>
+        <div class="col-6 col-lg-3"><div class="photo-slot"><img src="../049_493-1.jpg" alt="Toronto male entertainer Miguel in cowboy costume" loading="lazy"></div></div>
+        <div class="col-6 col-lg-3"><div class="photo-slot"><img src="../final-construction.png" alt="Male entertainer in construction worker costume" loading="lazy"></div></div>
+        <div class="col-6 col-lg-3"><div class="photo-slot"><img src="../013_13-1.jpg" alt="Miguel, Toronto male entertainer" loading="lazy"></div></div>
+        <div class="col-6 col-lg-3"><div class="photo-slot"><img src="../pic-bowtie%20(1).jpg" alt="Toronto male entertainer Miguel wearing a bow tie" loading="lazy"></div></div>
+        <div class="col-6 col-lg-3"><div class="photo-slot"><img src="../E7-123.jpg" alt="Miguel, male stripper available for Toronto events" loading="lazy"></div></div>
+        <div class="col-6 col-lg-3"><div class="photo-slot"><img src="../E7-175-1.jpg" alt="Shirtless male performer wearing grey camouflage trousers outdoors" loading="lazy"></div></div>
+        <div class="col-6 col-lg-3"><div class="photo-slot"><img src="../miguel1.png" alt="Miguel performing at a Toronto bachelorette party" style="object-position:center top" loading="lazy"></div></div>
+        <div class="col-6 col-lg-3"><div class="photo-slot"><img src="../miguel2.png" alt="Toronto male stripper in themed costume" loading="lazy"></div></div>
+        <div class="col-6 col-lg-3"><div class="photo-slot"><img src="../image-25.png" alt="Cowboy-themed male dancer performing at a bachelorette celebration" loading="lazy"></div></div>
+        <div class="col-6 col-lg-3"><div class="photo-slot"><img src="../miguel4.png" alt="Birthday party male entertainer in Toronto" loading="lazy"></div></div>
+        <div class="col-6 col-lg-3"><div class="photo-slot"><img src="../102_0242.jpg" alt="Male entertainer in a white naval officer costume beside an ornate mirror" loading="lazy"></div></div>
+        <div class="col-6 col-lg-3"><div class="photo-slot"><img src="../110_110-1.jpg" alt="Toronto male dancer posing poolside in a white captain uniform" loading="lazy"></div></div>
+        <div class="col-6 col-lg-3"><div class="photo-slot"><img src="../miguel3.png" alt="Private male stripper show in a Toronto hotel suite" loading="lazy"></div></div>
+        <div class="col-6 col-lg-3"><div class="photo-slot"><img src="../E7-302-1.jpg" alt="Toronto male dancer portfolio photo" loading="lazy"></div></div>
       </div>
     </div>
-  </div>
-</section>
-
+  </section>
 
   <section class="pt-0">
     <div class="container">
@@ -439,22 +230,80 @@ section{padding:6rem 0}
             </div>
           </div>
         </div>
+
         <div class="col-lg-5 px-4 px-lg-5 pt-5 pt-lg-0 d-flex flex-column justify-content-center">
           <span class="eyebrow">Get in Touch</span>
           <h2 class="section-title mb-3">Let's Connect.</h2>
           <p class="text-muted-2">Planning a bachelorette, birthday or surprise show? Send the details and Miguel will reply by text with availability.</p>
-          <form class="form-dark mt-2" id="bookForm" novalidate>
+
+          <!-- EMAIL BOOKING FORM -->
+          <form class="form-dark mt-2" id="bookForm" action="https://formspree.io/f/meakqrdl" method="POST">
             <div class="row g-3">
-              <div class="col-sm-6"><label for="fName">Name *</label><input class="form-control" id="fName" placeholder="Your name" required></div>
-              <div class="col-sm-6"><label for="fDate">Event Date *</label><input class="form-control" id="fDate" type="date" required></div>
-              <div class="col-sm-6"><label for="fType">Party Type</label><select class="form-select" id="fType"><option>Bachelorette</option><option>Birthday</option><option>Surprise</option><option>Girls' Night</option><option>Other</option></select></div>
-              <div class="col-sm-6"><label for="fCity">City *</label><input class="form-control" id="fCity" placeholder="e.g. Mississauga" required></div>
-              <div class="col-12"><label for="fMsg">Details</label><textarea class="form-control" id="fMsg" rows="3" placeholder="Venue, number of guests, theme"></textarea></div>
-              <div class="col-12"><button type="submit" class="btn btn-red w-100">Send Message &rarr;</button></div>
+              <div class="col-md-6">
+                <label for="fType">Event Type *</label>
+                <select class="form-select" id="fType" name="event_type" required>
+                  <option value="">Select event type</option>
+                  <option>Bachelorette</option><option>Birthday</option><option>Bridal Shower</option><option>Girls Night Out</option><option>Office Party</option><option>Corporate Event</option><option>Divorce Party</option><option>Limo Bus</option><option>Club Bookings</option><option>Retirement Party</option><option>Charity Fundraiser</option><option>Passion party</option><option>Body Painting</option><option>Going Away Party</option><option>Other</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label for="fDate">Event Date *</label>
+                <input class="form-control" id="fDate" name="event_date" type="date" required>
+              </div>
+              <div class="col-md-6">
+                <label for="fCity">Event Location (City) *</label>
+                <input class="form-control" id="fCity" name="city" type="text" placeholder="e.g. Blue Mountain" required>
+              </div>
+              <div class="col-md-6">
+                <label for="fTime">Requested Show Time *</label>
+                <input class="form-control" id="fTime" name="event_time" type="time" required>
+              </div>
+              <div class="col-md-6">
+                <label for="fGuests">Estimated Number of Guests *</label>
+                <input class="form-control" id="fGuests" name="guests" type="number" min="1" step="1" placeholder="e.g. 15" required>
+              </div>
+              <div class="col-md-6">
+                <label for="fVenue">Venue Type *</label>
+                <select class="form-select" id="fVenue" name="venue" required>
+                  <option value="">Select venue type</option>
+                  <option>House</option><option>Apartment</option><option>Condo</option><option>Airbnb</option><option>Cottage</option><option>Hotel</option><option>Limo Bus</option><option>Boat</option><option>Restaurant</option><option>Bar</option><option>Night Club</option><option>Office</option><option>Banquet Hall</option><option>Other</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label for="fCostume">Costume Choice</label>
+                <select class="form-select" id="fCostume" name="costume">
+                  <option value="">Select costume choice</option>
+                  <option>Police Officer</option><option>Firefighter</option><option>Construction Worker</option><option>Cowboy</option><option>Military/Army</option><option>Navy</option><option>Lumberjack</option><option>Pilot</option><option>Pizza Delivery Guy</option><option>Doctor</option><option>Santa</option><option>Waiter</option><option>Hotel Manager</option><option>Leather</option><option>Biker</option><option>Business Man</option><option>Tuxedo Suit</option><option>Lifeguard</option><option>Casual</option><option>Other</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label for="fName">Your Name *</label>
+                <input class="form-control" id="fName" name="name" type="text" placeholder="Your name" required>
+              </div>
+              <div class="col-md-6">
+                <label for="fEmail">Your Email *</label>
+                <input class="form-control" id="fEmail" name="email" type="email" placeholder="Your email" required>
+              </div>
+              <div class="col-md-6">
+                <label for="fPhone">Contact Number *</label>
+                <input class="form-control" id="fPhone" name="phone" type="tel" placeholder="Your contact number" required>
+              </div>
+              <div class="col-12">
+                <label for="fMsg">Additional Details or Special Requests</label>
+                <textarea class="form-control" id="fMsg" name="message" rows="3" placeholder="Anything else I should know?"></textarea>
+              </div>
+              <div hidden><input name="_gotcha" tabindex="-1" autocomplete="off"></div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-red w-100">Send Your Inquiry &rarr;</button>
+              </div>
+              <div class="col-12">
+                <p class="text-center mb-0">Prefer to text? Send your booking inquiry to <a href="sms:+16473735252">647-373-5252</a>.</p>
+              </div>
             </div>
-            <p class="small-note mt-3 mb-0">Required fields are marked with an asterisk. Sends as a text message to 647-373-5252.</p>
+            <p class="small-note mt-3">Required fields are marked with an asterisk. Submitting a request does not confirm a booking.</p>
           </form>
         </div>
+
         <div class="col-lg-3 px-4 pt-5 pt-lg-0 d-flex flex-column justify-content-center text-lg-center visit">
           <span class="eyebrow">Independent &middot; Toronto, ON</span>
           <h2 class="mb-3">Serving Ontario</h2>
@@ -471,10 +320,13 @@ section{padding:6rem 0}
     <span>&copy; 2026 <span class="red">Miguel</span>. All rights reserved.</span>
     <span>Toronto &middot; GTA &middot; Ontario</span>
   </div>
+
   <footer class="foot-main">
     <div class="container">
       <div class="row g-4 align-items-center">
-        <div class="col-md-3 text-center text-md-start"><a class="logo" href="../index.html"><b>MIGUEL</b><small>Toronto Male Stripper</small></a></div>
+        <div class="col-md-3 text-center text-md-start">
+          <a class="logo" href="../index.html"><b>MIGUEL</b><small>Toronto Male Stripper</small></a>
+        </div>
         <div class="col-md-4">
           <div>Independent Male Entertainer</div>
           <div>Toronto, ON &amp; surrounding areas</div>
@@ -498,22 +350,12 @@ section{padding:6rem 0}
       </div>
     </div>
   </footer>
+
   <div class="disclaimer">
     <div class="container">Miguel is an independent entertainer based in Toronto, Canada. All shows are private and for adult audiences 18+. Booking is by phone or text only.</div>
   </div>
+
   <a href="tel:+16473735252" class="mobile-call">Call 647-373-5252</a>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script>
-    (function(){
-      var f=document.getElementById('bookForm'); if(!f) return;
-      f.addEventListener('submit',function(e){
-        e.preventDefault();
-        var n=f.querySelector('#fName').value.trim(),d=f.querySelector('#fDate').value,c=f.querySelector('#fCity').value.trim();
-        if(!n||!d||!c){f.classList.add('was-validated');return;}
-        var body='Hi Miguel, booking request\nName: '+n+'\nDate: '+d+'\nParty: '+f.querySelector('#fType').value+'\nCity: '+c+'\nDetails: '+f.querySelector('#fMsg').value.trim();
-        window.location.href='sms:+16473735252?&body='+encodeURIComponent(body);
-      });
-    })();
-  </script>
 </body>
 </html>
