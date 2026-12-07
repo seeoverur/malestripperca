@@ -222,17 +222,138 @@ section{padding:6rem 0}
       </div>
 
       <div class="col-6 col-lg-3">
-        <div class="photo-slot">
-          <img src="../pic-bowtie%20(1).jpg" alt="Toronto male entertainer Miguel wearing a bow tie" loading="lazy">
-        </div>
-      </div>
+        
+<form class="form-dark mt-2" id="bookForm" action="https://formspree.io/f/meakqrdl" method="POST">
+  <div class="row g-3">
 
-      <div class="col-6 col-lg-3">
-        <div class="photo-slot">
-          <img src="../E7-123.jpg" alt="Miguel, male stripper available for Toronto events" loading="lazy">
-        </div>
-      </div>
+    <div class="col-md-6">
+      <label for="fType">Event Type *</label>
+      <select class="form-select" id="fType" name="event_type" required>
+        <option value="">Select event type</option>
+        <option>Bachelorette</option>
+        <option>Birthday</option>
+        <option>Bridal Shower</option>
+        <option>Girls Night Out</option>
+        <option>Office Party</option>
+        <option>Corporate Event</option>
+        <option>Divorce Party</option>
+        <option>Limo Bus</option>
+        <option>Club Bookings</option>
+        <option>Retirement Party</option>
+        <option>Charity Fundraiser</option>
+        <option>Passion party</option>
+        <option>Body Painting</option>
+        <option>Going Away Party</option>
+        <option>Other</option>
+      </select>
+    </div>
 
+    <div class="col-md-6">
+      <label for="fDate">Event Date *</label>
+      <input class="form-control" id="fDate" name="event_date" required type="date">
+    </div>
+
+    <div class="col-md-6">
+      <label for="fCity">Event Location (City) *</label>
+      <input class="form-control" id="fCity" name="city" required type="text" placeholder="e.g. Blue Mountain">
+    </div>
+
+    <div class="col-md-6">
+      <label for="fTime">Requested Show Time *</label>
+      <input class="form-control" id="fTime" name="event_time" required type="time">
+    </div>
+
+    <div class="col-md-6">
+      <label for="fGuests">Estimated Number of Guests *</label>
+      <input class="form-control" id="fGuests" name="guests" required type="number" min="1" placeholder="e.g. 15">
+    </div>
+
+    <div class="col-md-6">
+      <label for="fVenue">Venue Type *</label>
+      <select class="form-select" id="fVenue" name="venue" required>
+        <option value="">Select venue type</option>
+        <option>House</option>
+        <option>Apartment</option>
+        <option>Condo</option>
+        <option>Airbnb</option>
+        <option>Cottage</option>
+        <option>Hotel</option>
+        <option>Limo Bus</option>
+        <option>Boat</option>
+        <option>Restaurant</option>
+        <option>Bar</option>
+        <option>Night Club</option>
+        <option>Office</option>
+        <option>Banquet Hall</option>
+        <option>Other</option>
+      </select>
+    </div>
+
+    <div class="col-12">
+      <label for="fCostume">Costume Choice</label>
+      <select class="form-select" id="fCostume" name="costume">
+        <option value="">Select costume choice</option>
+        <option>Police Officer</option>
+        <option>Firefighter</option>
+        <option>Construction Worker</option>
+        <option>Cowboy</option>
+        <option>Military/Army</option>
+        <option>Navy</option>
+        <option>Lumberjack</option>
+        <option>Pilot</option>
+        <option>Pizza Delivery Guy</option>
+        <option>Doctor</option>
+        <option>Santa</option>
+        <option>Waiter</option>
+        <option>Hotel Manager</option>
+        <option>Leather</option>
+        <option>Biker</option>
+        <option>Business Man</option>
+        <option>Tuxedo Suit</option>
+        <option>Lifeguard</option>
+        <option>Casual</option>
+        <option>Other</option>
+      </select>
+    </div>
+
+    <div class="col-12">
+      <label for="fName">Your Name *</label>
+      <input class="form-control" id="fName" name="name" required type="text" placeholder="Your name">
+    </div>
+
+    <div class="col-md-6">
+      <label for="fEmail">Your Email *</label>
+      <input class="form-control" id="fEmail" name="email" required type="email" placeholder="Your email">
+    </div>
+
+    <div class="col-md-6">
+      <label for="fPhone">Contact Number *</label>
+      <input class="form-control" id="fPhone" name="phone" required type="tel" placeholder="Your contact number">
+    </div>
+
+    <div class="col-12">
+      <label for="fMsg">Additional Details or Special Requests</label>
+      <textarea class="form-control" id="fMsg" name="message" rows="3" placeholder="Anything else I should know?"></textarea>
+    </div>
+
+    <div hidden>
+      <input name="_gotcha" tabindex="-1" autocomplete="off">
+    </div>
+
+    <div class="col-12">
+      <button type="submit" class="btn btn-red w-100">Send Your Inquiry &rarr;</button>
+    </div>
+
+    <div class="col-12">
+      <p class="text-center mb-0">
+        Prefer to text? Send your booking inquiry to
+        <a href="sms:+16473735252">647-373-5252</a>.
+      </p>
+    </div>
+
+  </div>
+  <p class="small-note mt-3">Required fields are marked with an asterisk. Submitting a request does not confirm a booking.</p>
+</form>
       <div class="col-6 col-lg-3">
         <div class="photo-slot">
           <img src="../E7-175-1.jpg" alt="Shirtless male performer wearing grey camouflage trousers outdoors" loading="lazy">
