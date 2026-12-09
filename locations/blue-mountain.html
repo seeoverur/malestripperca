@@ -98,6 +98,24 @@ section{padding:6rem 0}
 @media(min-width:768px){.mobile-call{display:none}}
 @media(max-width:991px){.split-img{min-height:520px}.split-text{padding:3.5rem 1.8rem}.white-card{margin:-6rem 1rem 0}.card-img{min-height:340px}}
 @media(max-width:767px){body{padding-bottom:58px}section{padding:4rem 0}.split-img .inner{padding:2rem}.stats{grid-template-columns:1fr}}
+  @media (max-width: 767px) {
+  html, body {
+    overflow-x: hidden;
+  }
+  .split-img .inner {
+    width: 100%;
+    min-width: 0;
+    padding: 2rem 1rem;
+  }
+  .split-img h2 {
+    font-size: 2rem;
+  }
+  .split-img .stats {
+    grid-template-columns: minmax(0, 1fr);
+    column-gap: 0.75rem;
+    overflow-wrap: anywhere;
+  }
+}
   </style>
 </head>
 <body>
