@@ -110,6 +110,21 @@ section{padding:6rem 0}
     overflow-x: hidden;
   }
 }
+  @media (max-width: 767px) {
+  .split-img .inner {
+    width: 100%;
+    min-width: 0;
+    padding: 2rem 1rem;
+  }
+  .split-img h2 {
+    font-size: 2rem;
+  }
+  .split-img .stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 0.75rem;
+    overflow-wrap: anywhere;
+  }
+}
   </style>
 </head>
 <body>
