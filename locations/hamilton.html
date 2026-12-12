@@ -41,12 +41,18 @@ a{color:#fff}a:hover{color:var(--red-2)}
 .btn-outline-red{border:1px solid var(--red);border-radius:0;color:#fff;font-family:Arial,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.2em;font-size:.82rem;padding:1.1rem 1.8rem}
 .btn-outline-red:hover{background:var(--red);color:#fff}
 /* hero: images/hero.jpg */
-.hero{min-height:92vh;display:flex;align-items:center;background:linear-gradient(90deg,rgba(5,5,12,.92) 0%,rgba(5,5,12,.7) 50%,rgba(5,5,12,.35) 100%),url("../image-55.png") center/cover no-repeat,radial-gradient(circle at 70% 40%,#2a1030 0%,#07070d 70%)}
-   @media(min-width:768px){
+.hero{
+  min-height:92vh;
+  display:flex;
+  align-items:center;
+  background:
+    url("../image-55.png") center/cover no-repeat,
+    radial-gradient(circle at 70% 40%,#2a1030 0%,#07070d 70%);
+}
+@media(min-width:768px){
   .hero{
     background:
-      linear-gradient(90deg,rgba(5,5,12,.92) 0%,rgba(5,5,12,.65) 50%,rgba(5,5,12,.28) 100%),
-           url("../image-55.png") 98% center/37% auto no-repeat,
+      url("../image-55.png") 98% center/37% auto no-repeat,
       radial-gradient(circle at 70% 40%,#2a1030 0%,#07070d 70%);
   }
 }
