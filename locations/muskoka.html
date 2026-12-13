@@ -124,6 +124,60 @@ section{padding:6rem 0}
   }
 }
   </style>
+  <style>
+.hero {
+  min-height: 92vh;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(105deg, rgba(4,4,12,.78), rgba(4,4,12,.34)),
+    url("../Muskoka1JPG-scaled.jpg") center/auto 95% no-repeat,
+    radial-gradient(circle at 70% 40%, #2a1030 0%, #07070d 70%);
+}
+
+@media (min-width: 768px) {
+  .hero {
+    position: relative;
+    background: radial-gradient(
+      circle at 70% 40%,
+      #2a1030 0%, #07070d 70%
+    );
+  }
+
+  .hero::before {
+    content: "";
+    position: absolute;
+    right: 1%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 39%;
+    aspect-ratio: 3 / 2;
+    background: url("../Muskoka1JPG-scaled.jpg")
+      center center / cover no-repeat;
+    pointer-events: none;
+  }
+
+  .hero h1 {
+    font-size: min(5.2vw, 5rem);
+    max-width: 55%;
+  }
+
+  .hero p.lead {
+    max-width: 55%;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero h1 {
+    font-size: clamp(2rem, 10.8vw, 3rem);
+  }
+
+  .hero .red,
+  .hero .eyebrow {
+    color: #ff514c;
+  }
+}
+</style>
 </head>
 <body>
 
